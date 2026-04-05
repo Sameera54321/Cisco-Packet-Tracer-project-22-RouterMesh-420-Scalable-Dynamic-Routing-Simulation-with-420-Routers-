@@ -1,0 +1,187 @@
+en
+conf t
+vlan 10
+name Software_Engineering_A
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 10
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+.............................................................
+
+en
+conf t
+vlan 20
+name Finance
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 20
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+....................................................................
+
+en
+conf t
+vlan 30
+name HR
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 30
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+.........................................................................
+
+en
+conf t
+vlan 40
+name Marketing
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 40
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+...........................................................................
+
+en
+conf t
+vlan 50
+name Sales
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 50
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+...........................................................................
+
+en
+conf t
+vlan 60
+name IT_Support_A
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 60
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+...........................................................................
+
+en
+conf t
+vlan 100
+name server
+ex
+int range f0/1-4
+switchport mode access
+switchport access vlan 100
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+
+
+
+########## Building B ################
+
+en
+conf t
+vlan 70
+name Software_Engineering_B
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 70
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+..........................................................................
+
+en
+conf t
+vlan 80
+name Purchasing
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 80
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+...........................................................................
+
+en
+conf t
+vlan 90
+name Maintenance
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 90
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan
+
+..............................................................................
+
+en
+conf t
+vlan 95
+name IT_Support_B
+ex
+int range f0/1-24
+switchport mode access
+switchport access vlan 95
+ex
+int range g0/1-2
+switchport mode trunk
+do wr
+ex
+do show vlan

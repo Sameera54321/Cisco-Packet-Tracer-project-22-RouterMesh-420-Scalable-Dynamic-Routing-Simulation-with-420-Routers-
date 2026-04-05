@@ -1,0 +1,39 @@
+router ospf 5
+router-id 5.5.5.5
+network 172.31.0.0 0.0.0.255 area 0
+network 172.31.1.0 0.0.0.127 area 0
+network 172.31.1.128 0.0.0.127 area 0
+network 172.31.2.0 0.0.0.127 area 0
+network 172.31.2.128 0.0.0.63 area 0
+network 172.31.2.192 0.0.0.63 area 0
+network 172.31.3.0 0.0.0.31 area 0
+network 172.31.3.32 0.0.0.31 area 0
+network 172.31.3.64 0.0.0.31 area 0
+network 172.31.3.96 0.0.0.15 area 0
+
+network 203.0.115.0 0.0.0.7 area 0
+
+
+network 192.168.10.0 0.0.0.3 area 0
+network 192.168.10.4 0.0.0.3 area 0
+network 192.168.10.8 0.0.0.3 area 0
+network 192.168.10.12 0.0.0.3 area 0
+
+
+network 192.168.20.0 0.0.0.3 area 0
+network 192.168.20.4 0.0.0.3 area 0
+
+network 192.168.100.0 0.0.0.3 area 0
+
+network 192.168.30.0 0.0.0.3 area 0
+network 192.168.30.4 0.0.0.3 area 0
+
+
+network 192.168.40.0 0.0.0.3 area 0
+network 192.168.40.4 0.0.0.3 area 0
+network 192.168.40.8 0.0.0.3 area 0
+network 192.168.40.12 0.0.0.3 area 0
+
+
+
+do wr

@@ -1,0 +1,113 @@
+en
+conf t
+vlan 70
+name Software_Engineering_B
+
+vlan 80
+name Purchasing
+
+vlan 90
+name Maintenance
+
+vlan 95
+name IT_Support_B
+
+do wr
+ex
+
+
+ip routing
+
+int vlan 70
+no sh
+ip address 172.31.1.131 255.255.255.128
+ip helper-address 203.0.115.4
+ip helper-address 203.0.115.5
+
+standby 8 ip 172.31.1.129
+standby 8 priority 100
+standby 8 preempt
+
+ex
+
+int vlan 80
+no sh
+ip address 172.31.2.3 255.255.255.128
+ip helper-address 203.0.115.4
+ip helper-address 203.0.115.5
+
+standby 9 ip 172.31.2.1
+standby 9 priority 100
+standby 9 preempt
+ex
+
+int vlan 90
+no sh
+ip address 172.31.3.35 255.255.255.224
+ip helper-address 203.0.115.4
+ip helper-address 203.0.115.5
+
+standby 10 ip 172.31.3.33
+standby 10 priority 100
+standby 10 preempt
+ex
+
+int vlan 95
+no sh
+ip address 172.31.3.99 255.255.255.240
+ip helper-address 203.0.115.4
+ip helper-address 203.0.115.5
+
+standby 11 ip 172.31.3.97
+standby 11 priority 100
+standby 11 preempt
+ex
+
+
+
+
+do wr
+
+
+
+
+router ospf 4
+router-id 4.4.4.4
+network 172.31.0.0 0.0.0.255 area 0
+network 172.31.1.0 0.0.0.127 area 0
+network 172.31.1.128 0.0.0.127 area 0
+network 172.31.2.0 0.0.0.127 area 0
+network 172.31.2.128 0.0.0.63 area 0
+network 172.31.2.192 0.0.0.63 area 0
+network 172.31.3.0 0.0.0.31 area 0
+network 172.31.3.32 0.0.0.31 area 0
+network 172.31.3.64 0.0.0.31 area 0
+network 172.31.3.96 0.0.0.15 area 0
+
+network 203.0.115.0 0.0.0.7 area 0
+
+
+network 192.168.10.0 0.0.0.3 area 0
+network 192.168.10.4 0.0.0.3 area 0
+network 192.168.10.8 0.0.0.3 area 0
+network 192.168.10.12 0.0.0.3 area 0
+
+
+network 192.168.20.0 0.0.0.3 area 0
+network 192.168.20.4 0.0.0.3 area 0
+
+network 192.168.100.0 0.0.0.3 area 0
+
+network 192.168.30.0 0.0.0.3 area 0
+network 192.168.30.4 0.0.0.3 area 0
+
+
+network 192.168.40.0 0.0.0.3 area 0
+network 192.168.40.4 0.0.0.3 area 0
+network 192.168.40.8 0.0.0.3 area 0
+network 192.168.40.12 0.0.0.3 area 0
+
+
+
+do wr
+

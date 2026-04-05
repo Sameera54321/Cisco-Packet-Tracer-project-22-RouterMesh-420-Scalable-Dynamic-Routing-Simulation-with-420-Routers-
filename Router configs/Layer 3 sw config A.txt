@@ -1,0 +1,105 @@
+en
+conf t
+vlan 10
+name Software_Engineering_A
+
+vlan 20
+name Finance
+
+vlan 30
+name HR
+
+vlan 40
+name Marketing
+
+vlan 50
+name Sales
+
+vlan 60
+name IT_Support_A
+
+vlan 100
+name server
+
+do wr
+ex
+
+int range g1/0/23-24
+no switchport
+
+
+ip routing
+
+int vlan 10
+no sh
+ip address 172.31.0.2 255.255.255.0
+ip helper-address 203.0.115.4
+
+standby 1 ip 172.31.0.1
+standby 1 priority 110
+standby 1 preempt
+
+ex
+
+int vlan 20
+no sh
+ip address 172.31.2.194 255.255.255.192
+ip helper-address 203.0.115.4
+
+standby 2 ip 172.31.2.193
+standby 2 priority 110
+standby 2 preempt
+ex
+
+int vlan 30
+no sh
+ip address 172.31.3.2 255.255.255.224
+ip helper-address 203.0.115.4
+
+standby 3 ip 172.31.3.1
+standby 3 priority 110
+standby 3 preempt
+ex
+
+int vlan 40
+no sh
+ip address 172.31.1.2 255.255.255.128
+ip helper-address 203.0.115.4
+
+standby 4 ip 172.31.1.1
+standby 4 priority 110
+standby 4 preempt
+ex
+
+int vlan 50
+no sh
+ip address 172.31.2.130 255.255.255.192
+ip helper-address 203.0.115.4
+
+standby 5 ip 172.31.2.129
+standby 5 priority 110
+standby 5 preempt
+ex
+
+int vlan 60
+no sh
+ip address 172.31.3.66 255.255.255.224
+ip helper-address 203.0.115.4
+
+standby 6 ip 172.31.3.65
+standby 6 priority 110
+standby 6 preempt
+ex
+
+int vlan 100
+no sh
+ip address 203.0.115.2 255.255.255.248
+
+standby 7 ip 203.0.115.1
+standby 7 priority 110
+standby 7 preempt
+ex
+
+do wr
+
+

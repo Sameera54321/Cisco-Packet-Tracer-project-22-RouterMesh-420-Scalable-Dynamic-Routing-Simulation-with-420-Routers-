@@ -1,0 +1,36 @@
+
+router ospf 1
+router-id 1.1.1.1
+network 172.31.0.0 0.0.0.255 area 0
+network 172.31.1.0 0.0.0.127 area 0
+network 172.31.1.128 0.0.0.127 area 0
+network 172.31.2.0 0.0.0.127 area 0
+network 172.31.2.128 0.0.0.63 area 0
+network 172.31.2.192 0.0.0.63 area 0
+network 172.31.3.0 0.0.0.31 area 0
+network 172.31.3.32 0.0.0.31 area 0
+network 172.31.3.64 0.0.0.31 area 0
+network 172.31.3.96 0.0.0.15 area 0
+
+network 203.0.115.0 0.0.0.7 area 0
+
+
+network 10.10.10.0 0.0.0.3 area 0
+network 10.10.10.4 0.0.0.3 area 0
+network 10.10.10.8 0.0.0.3 area 0
+network 10.10.10.12 0.0.0.3 area 0
+
+
+network 20.10.100.0 0.0.0.3 area 0
+network 20.10.100.4 0.0.0.3 area 0
+
+network 192.168.200.0 0.0.0.3 area 0
+
+network 20.10.110.0 0.0.0.3 area 0
+network 20.10.110.4 0.0.0.3 area 0
+
+
+network 20.20.20.0 0.0.0.3 area 0
+network 20.20.20.4 0.0.0.3 area 0
+network 20.20.20.8 0.0.0.3 area 0
+network 20.20.20.12 0.0.0.3 area 0
