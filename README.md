@@ -1,0 +1,2 @@
+# Cisco-Packet-Tracer-project-22-RouterMesh-420-Scalable-Dynamic-Routing-Simulation-with-420-Routers-
+I’m excited to share my latest networking project – RouterMesh‑420 – a massive Cisco Packet Tracer simulation featuring 420 routers (Router0 through Router419), interconnected in a scalable, hierarchical topology.The design includes a core of interconnected routers,distribution layers and a few access devices(PCs,switch,printer,accesspoint,server) 
